@@ -1,0 +1,54 @@
+# FAQ &amp; Troubleshooting
+
+## Is it on the Play Store?
+
+Not currently. Download the signed APK from the [Releases](https://github.com/jrs8205/arkikeskus-launcher/releases/latest) page. The app updates itself from new GitHub releases after that.
+
+## Is it free? Does it have ads or tracking?
+
+Yes, it's free and open-source (Apache-2.0). No ads, no analytics, no accounts. Network access is used only for the in-app updater and — if you enable it — Google Drive backup.
+
+## How do I set it as my default launcher? How do I switch back?
+
+Tap **Set as default launcher** on the first-run card, or use *Settings ▸ Apps ▸ Default apps ▸ Home app*. Use the same screen to switch back to another launcher.
+
+## Which Android versions are supported?
+
+Android 11 (API 30) and newer.
+
+## Notification dots don't show
+
+Grant **notification access**: *Settings ▸ Notifications ▸ Notification access* (there's a shortcut in the app's notification settings), then enable dots in the launcher's settings. Some apps also disable badges in their own notification-channel settings.
+
+## An icon pack doesn't appear in the picker, or doesn't change some icons
+
+- Make sure the pack is a real, fully-installed icon pack. A few "icon pack maker" apps only produce a pack after you export it.
+- Packs only include icons for the apps their author drew, so some apps keep their normal icon — this is normal.
+- See the full guide: **[Icon Packs](Icon-Packs)**.
+
+## My widgets disappeared after restoring a backup
+
+They come back as **"Tap to set up" placeholders** in their original spot. Tap each one to reconnect it. See **[Backup &amp; Restore ▸ Restoring widgets](Backup-and-Restore#restoring-widgets)**. A widget is only restored if its app is installed.
+
+## The mobile-signal indicator in the status bar is missing
+
+The status bar shows mobile signal only when a SIM with service is present. On a Wi-Fi-only device (no SIM) it is hidden by design.
+
+## Can I stop it moving my icons around by accident?
+
+Turn on **Lock desktop** in *Settings ▸ Home*. Icons can't be moved, removed, or added while it's on; taps still launch apps.
+
+## How do I report a bug or request a feature?
+
+Open an [issue](https://github.com/jrs8205/arkikeskus-launcher/issues) on GitHub. Pull requests are welcome too.
+
+## How do I build it from source?
+
+You need JDK 21 and the Android SDK:
+
+```bash
+./gradlew :app:assembleDebug
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+```
+
+See the [README](https://github.com/jrs8205/arkikeskus-launcher#build) for details on the module layout and tech stack.

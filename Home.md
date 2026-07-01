@@ -1,1 +1,43 @@
-Welcome to the arkikeskus-launcher wiki!
+# Arkikeskus Launcher
+
+A modern, lightweight **Android home-screen launcher** built entirely with **Jetpack Compose** and **Material 3**. It is bilingual (Finnish and English) and free and open-source under the Apache-2.0 license.
+
+This wiki is the user guide. For the project overview and developer notes, see the [README](https://github.com/jrs8205/arkikeskus-launcher#readme).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jrs8205/arkikeskus-launcher/main/docs/screenshots/home.png" width="24%" alt="Home screen with a widget" />
+  <img src="https://raw.githubusercontent.com/jrs8205/arkikeskus-launcher/main/docs/screenshots/drawer.png" width="24%" alt="App drawer with search" />
+  <img src="https://raw.githubusercontent.com/jrs8205/arkikeskus-launcher/main/docs/screenshots/widgets.png" width="24%" alt="Widget picker with search" />
+  <img src="https://raw.githubusercontent.com/jrs8205/arkikeskus-launcher/main/docs/screenshots/settings.png" width="24%" alt="Settings" />
+</p>
+
+## Get started
+
+1. **[Download the latest APK](https://github.com/jrs8205/arkikeskus-launcher/releases/latest)** and install it (Android 11 / API 30 or newer).
+2. Open the app and tap **Set as default launcher**, or set it from Android's *Settings ▸ Apps ▸ Default apps ▸ Home app*.
+3. See **[Getting Started](Getting-Started)** for the full first-run walkthrough.
+
+After the first install the launcher keeps itself up to date from new GitHub releases — it notifies you and installs with one tap.
+
+## What's inside
+
+| Guide | What it covers |
+|---|---|
+| **[Getting Started](Getting-Started)** | Install, set as default, first-run onboarding, permissions |
+| **[Features](Features)** | Home &amp; dock, app drawer &amp; search, widgets, folders, gestures, customization |
+| **[Icon Packs](Icon-Packs)** | Apply a third-party icon pack across every surface |
+| **[Backup &amp; Restore](Backup-and-Restore)** | Export/import a file, or auto-back-up to Google Drive |
+| **[FAQ &amp; Troubleshooting](FAQ)** | Common questions and fixes |
+
+## Highlights
+
+- Paged home screen with free icon placement and smooth drag-and-drop
+- App drawer with universal search (apps, settings, contacts, calculator)
+- Home-screen widgets — add, resize, move, reconfigure, stretch to full width
+- **Third-party icon packs** and Material You themed icons
+- **Backup &amp; restore** including widgets, plus optional Google Drive auto-backup
+- Configurable gestures, notification dots, folders, an optional status bar, and more
+
+## License
+
+Licensed under the **Apache License 2.0**. It re-implements design and architecture patterns (in Compose) from the Android Open Source Project's Launcher3, also Apache-2.0 — see [NOTICE](https://github.com/jrs8205/arkikeskus-launcher/blob/main/NOTICE).

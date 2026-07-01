@@ -1,0 +1,67 @@
+# Features
+
+A practical guide to what the launcher does and how to use it.
+
+## Home screen &amp; dock
+
+- **Paged home screen** with **free icon placement** — put icons anywhere on the grid, not just the next free slot.
+- **Drag and drop** icons within a page, **across pages** (drag to the screen edge to flip), and between the home grid and the dock.
+- **Dock** of favourite apps at the bottom. Drag apps in and out; long-press and drag sideways to reorder.
+- **Remove** an item by dragging it up to the **Remove** pill at the top of the screen.
+- **Lock desktop** — a toggle in *Settings ▸ Home* that prevents accidental moving, removing, or adding of items. Taps still launch apps.
+- **Pages** are created only when you drop an icon onto a new one, and an optional page indicator shows your position.
+
+## App drawer &amp; universal search
+
+Swipe up to open the drawer. The single search box finds:
+
+- installed **apps**,
+- common **system settings** pages — type "wifi", "battery", "bluetooth", … to jump straight to them,
+- **contacts** (opt-in; needs the *Read contacts* permission),
+- a **calculator / unit converter** — type `12*7` or `100 cm to in`.
+
+An optional **most-used apps** row can appear above the alphabetical list. You can also **hide apps** from the drawer and restore them later from settings.
+
+## Widgets
+
+- **Add** a widget from the empty-area menu (long-press the home background ▸ *Widgets*). The picker has its own search box.
+- **Resize** and **move** a widget: long-press it to enter edit mode, then drag the handles or the body. Use the arrow buttons to move it to another page.
+- **Reconfigure** widgets that support it, and stretch a widget to **full width** (edge to edge).
+- **Collection widgets** (chat lists, calendars, …) scroll in place.
+- Widgets are included in backups — see [Backup &amp; Restore](Backup-and-Restore).
+
+## Folders
+
+- **On the home screen:** drop one app onto another to create a folder. Open it to rename, launch, or remove apps; drag a folder like any icon.
+- **In the app drawer:** create drawer folders from *Settings ▸ Drawer* to group apps in the drawer itself.
+
+## Icons
+
+- **[Third-party icon packs](Icon-Packs)** — apply an installed icon pack across home, dock, drawer and folders.
+- **Material You themed icons** — monochrome, tinted to your system colours (on supported Android versions).
+- **App-label text size and colour**, adjustable per your taste.
+- **Rename apps** with custom labels, from the long-press menu.
+
+## Gestures
+
+Configure these in *Settings ▸ Gestures*:
+
+- **Swipe up** → open the app drawer.
+- **Swipe down** → open the notification shade.
+- **Left-edge swipe** → launch an app of your choice.
+
+## Status bar (optional)
+
+An optional themed status bar shows the clock, live indicators (Wi-Fi, mobile signal, Bluetooth, battery, alarm, Do-Not-Disturb, and more) and notification icons, with dynamic colours. Turn it on in *Settings ▸ Home*, and optionally hide the system status bar for a full-screen look. You can adjust the darkness of the bar's background.
+
+## Notifications
+
+- **Notification dots / badges** on app icons — a plain dot or a Nova-style count. Needs notification access.
+
+## Customization summary
+
+From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, size, colour), **dock opacity**, the **page indicator**, **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, **drawer search** sources, and more.
+
+## Keeping up to date
+
+The built-in updater checks GitHub releases in the background and installs updates with one tap. Configure the check frequency, and restrict it to Wi-Fi / while charging, in *Settings ▸ Updates*.
