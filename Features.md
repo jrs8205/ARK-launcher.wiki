@@ -20,7 +20,7 @@ Swipe up to open the drawer. The single search box finds:
 - **contacts** (opt-in; needs the *Read contacts* permission),
 - a **calculator / unit converter** — type `12*7` or `100 cm to in`.
 
-An optional **most-used apps** row can appear above the alphabetical list. You can also **hide apps** from the drawer and restore them later from settings.
+An optional **most-used apps** row can appear above the alphabetical list. You can also **hide apps** from the drawer and restore them later from settings. By default the drawer reopens scrolled back to the top on every open; turn off *Settings ▸ Drawer ▸ Always open at top* if you'd rather it remembers your last scroll position.
 
 ## Widgets
 
