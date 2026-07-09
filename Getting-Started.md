@@ -2,9 +2,9 @@
 
 ## 1. Install
 
-Arkikeskus Launcher is distributed as a signed APK on the [Releases](https://github.com/jrs8205/arkikeskus-launcher/releases/latest) page (it is not on the Play Store).
+ARK-launcher is distributed as a signed APK on the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page (it is not on the Play Store).
 
-1. On your Android device, open the [latest release](https://github.com/jrs8205/arkikeskus-launcher/releases/latest) and download the `.apk` asset.
+1. On your Android device, open the [latest release](https://github.com/jrs8205/ARK-launcher/releases/latest) and download the `.apk` asset.
 2. Open the downloaded file. Android will ask to allow installing from this source the first time — allow it, then install.
 
 **Requirements:** Android 11 (API 30) or newer.
@@ -16,7 +16,7 @@ The APK is signed, so future in-app updates install cleanly over it. Every relea
 You have two ways:
 
 - **From the app:** on first launch a welcome card appears with a **Set as default launcher** button. Tap it and confirm in the system dialog.
-- **From Android settings:** *Settings ▸ Apps ▸ Default apps ▸ Home app* and pick **Arkikeskus Launcher**.
+- **From Android settings:** *Settings ▸ Apps ▸ Default apps ▸ Home app* and pick **ARK-launcher**.
 
 To switch back to another launcher later, use the same *Default apps ▸ Home app* screen.
 

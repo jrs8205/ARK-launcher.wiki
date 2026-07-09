@@ -1,6 +1,6 @@
 # Backup &amp; Restore
 
-Arkikeskus Launcher can back up your home layout and settings, so you can move to a new phone or recover after a reset. There are two options — a **file** you keep yourself, and optional **Google Drive** auto-backup.
+ARK-launcher can back up your home layout and settings, so you can move to a new phone or recover after a reset. There are two options — a **file** you keep yourself, and optional **Google Drive** auto-backup.
 
 Open **Settings ▸ Backup** to find both.
 

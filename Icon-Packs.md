@@ -1,6 +1,6 @@
 # Icon Packs
 
-Arkikeskus Launcher supports **third-party icon packs** — the same packs made for Nova, ADW, Apex and similar launchers. A selected pack restyles your app icons across the **home screen, dock, app drawer and folders**.
+ARK-launcher supports **third-party icon packs** — the same packs made for Nova, ADW, Apex and similar launchers. A selected pack restyles your app icons across the **home screen, dock, app drawer and folders**.
 
 ## How to use an icon pack
 

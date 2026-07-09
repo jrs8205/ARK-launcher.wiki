@@ -1,4 +1,4 @@
-### Arkikeskus Launcher
+### ARK-launcher
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
@@ -9,4 +9,4 @@
 
 ---
 
-[Latest release ↗](https://github.com/jrs8205/arkikeskus-launcher/releases/latest)
+[Latest release ↗](https://github.com/jrs8205/ARK-launcher/releases/latest)

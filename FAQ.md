@@ -2,7 +2,7 @@
 
 ## Is it on the Play Store?
 
-Not currently. Download the signed APK from the [Releases](https://github.com/jrs8205/arkikeskus-launcher/releases/latest) page. The app updates itself from new GitHub releases after that.
+Not currently. Download the signed APK from the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page. The app updates itself from new GitHub releases after that.
 
 ## Is it free? Does it have ads or tracking?
 
@@ -40,7 +40,7 @@ Turn on **Lock desktop** in *Settings ▸ Home*. Icons can't be moved, removed, 
 
 ## How do I report a bug or request a feature?
 
-Open an [issue](https://github.com/jrs8205/arkikeskus-launcher/issues) on GitHub. Pull requests are welcome too.
+Open an [issue](https://github.com/jrs8205/ARK-launcher/issues) on GitHub. Pull requests are welcome too.
 
 ## How do I build it from source?
 
@@ -51,4 +51,4 @@ You need JDK 21 and the Android SDK:
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-See the [README](https://github.com/jrs8205/arkikeskus-launcher#build) for details on the module layout and tech stack.
+See the [README](https://github.com/jrs8205/ARK-launcher#build) for details on the module layout and tech stack.
