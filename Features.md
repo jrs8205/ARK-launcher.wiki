@@ -28,6 +28,19 @@ An optional **most-used apps** row can appear above the alphabetical list. You c
 - **Resize** and **move** a widget: long-press it to enter edit mode, then drag the handles or the body. Use the arrow buttons to move it to another page.
 - **Reconfigure** widgets that support it, and stretch a widget to **full width** (edge to edge).
 - **Collection widgets** (chat lists, calendars, …) scroll in place.
+
+## Clock & calendar widget
+
+The launcher also has its own built-in widget: a large clock, the date, your **next alarm**, the **next calendar event** (7-day lookahead) and the **current weather** with your locality (data by [Open-Meteo](https://open-meteo.com/)).
+
+- New installs get it automatically at the top of the first page; add it any time from the widget picker's **ARK-launcher** section.
+- Long-press to move or resize — the content scales with the size.
+- Tap the clock to open your clock app, the date to open the calendar, and the event to open it in your calendar app.
+- The event row needs the *Calendar* permission and the weather a *coarse location* permission — both asked with a tap in the widget itself. The weather slot can be turned off in *Settings ▸ Home ▸ Weather in the widget*.
+
+## First-run setup
+
+A fresh install starts with a short intro: set ARK-launcher as your default launcher, learn the core gestures and grant the permissions in one place (you can skip it — everything is still asked in context where it's needed). New installs also start with a ready-made dock: phone, messages, settings, browser and camera.
 - Widgets are included in backups — see [Backup &amp; Restore](Backup-and-Restore).
 
 ## Folders
