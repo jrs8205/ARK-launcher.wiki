@@ -10,3 +10,5 @@
 ---
 
 [Latest release ↗](https://github.com/jrs8205/ARK-launcher/releases/latest)
+
+[Discussions ↗](https://github.com/jrs8205/ARK-launcher/discussions)

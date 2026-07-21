@@ -40,7 +40,7 @@ Turn on **Lock desktop** in *Settings ▸ Home*. Icons can't be moved, removed, 
 
 ## How do I report a bug or request a feature?
 
-Open an [issue](https://github.com/jrs8205/ARK-launcher/issues) on GitHub. Pull requests are welcome too.
+For bugs, open an [issue](https://github.com/jrs8205/ARK-launcher/issues) on GitHub. For feature ideas, questions, and general feedback, use [**GitHub Discussions**](https://github.com/jrs8205/ARK-launcher/discussions) — in English or Finnish. You can also open Discussions straight from the app via *Settings ▸ Feedback*. Pull requests are welcome too.
 
 ## How do I build it from source?
 

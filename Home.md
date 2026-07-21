@@ -38,6 +38,10 @@ After the first install the launcher keeps itself up to date from new GitHub rel
 - **Backup &amp; restore** including widgets, plus optional Google Drive auto-backup
 - Configurable gestures, notification dots, folders, an optional status bar, and more
 
+## Feedback
+
+Questions, ideas, and general chat: [**GitHub Discussions**](https://github.com/jrs8205/ARK-launcher/discussions) — in English or Finnish. Bug reports: [Issues](https://github.com/jrs8205/ARK-launcher/issues). Discussions is also one tap away in the app: *Settings ▸ Feedback*.
+
 ## License
 
 Licensed under the **Apache License 2.0**. It re-implements design and architecture patterns (in Compose) from the Android Open Source Project's Launcher3, also Apache-2.0 — see [NOTICE](https://github.com/jrs8205/ARK-launcher/blob/main/NOTICE).
