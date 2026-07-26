@@ -40,7 +40,7 @@ After the first install the launcher keeps itself up to date from new GitHub rel
 
 ## Feedback
 
-Questions, ideas, and general chat: [**GitHub Discussions**](https://github.com/jrs8205/ARK-launcher/discussions) — in English or Finnish. Bug reports: [Issues](https://github.com/jrs8205/ARK-launcher/issues). Discussions is also one tap away in the app: *Settings ▸ Feedback*.
+Questions, ideas, and general chat: [**GitHub Discussions**](https://github.com/jrs8205/ARK-launcher/discussions) or the [**Telegram group**](https://t.me/ARKlauncher) — in English or Finnish. Bug reports: [Issues](https://github.com/jrs8205/ARK-launcher/issues). Both are one tap away in the app: *Settings ▸ Feedback*.
 
 ## License
 
