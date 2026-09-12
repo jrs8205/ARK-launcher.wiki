@@ -9,7 +9,7 @@ ARK-launcher is distributed as a signed APK on the [Releases](https://github.com
 
 **Requirements:** Android 11 (API 30) or newer.
 
-The APK is signed, so future in-app updates install cleanly over it. Every release is built with R8 and signed with the same key.
+Every release is built with R8 and signed with the same key, so a newer APK always installs cleanly over the old one. To update, install the newer APK from the Releases page (*Settings ▸ Updates ▸ Check for updates* opens it) or use [Obtainium](https://github.com/ImranR98/Obtainium).
 
 ## 2. Set it as the default launcher
 
@@ -36,7 +36,6 @@ The launcher asks for a permission only when you enable the feature that needs i
 | **Notification dots / badges** and status-bar notification icons | Notification access | Settings ▸ Notifications ▸ *Notification access* (a shortcut is provided in the app's settings) |
 | **Status bar** mobile signal | Read phone state | Requested when you turn the status bar on |
 | **Contact search** in the drawer | Read contacts | Requested when you enable it in the drawer settings |
-| **In-app updates** | Install unknown apps | Requested the first time you install an update |
 
 None of these are required to use the launcher — skip the ones you don't want.
 

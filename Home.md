@@ -26,7 +26,7 @@ After the first install the launcher keeps itself up to date from new GitHub rel
 | **[Getting Started](Getting-Started)** | Install, set as default, first-run onboarding, permissions |
 | **[Features](Features)** | Home &amp; dock, app drawer &amp; search, widgets, folders, gestures, customization |
 | **[Icon Packs](Icon-Packs)** | Apply a third-party icon pack across every surface |
-| **[Backup &amp; Restore](Backup-and-Restore)** | Export/import a file, or auto-back-up to Google Drive |
+| **[Backup &amp; Restore](Backup-and-Restore)** | Export and import a backup file (layout, settings, widgets) |
 | **[FAQ &amp; Troubleshooting](FAQ)** | Common questions and fixes |
 
 ## Highlights
@@ -35,7 +35,7 @@ After the first install the launcher keeps itself up to date from new GitHub rel
 - App drawer with universal search (apps, settings, contacts, calculator)
 - Home-screen widgets — add, resize, move, reconfigure, stretch to full width
 - **Third-party icon packs** and Material You themed icons
-- **Backup &amp; restore** including widgets, plus optional Google Drive auto-backup
+- **Backup &amp; restore** to a file, including widgets
 - Configurable gestures, notification dots, folders, an optional status bar, and more
 
 ## Feedback

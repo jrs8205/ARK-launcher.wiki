@@ -1,8 +1,10 @@
 # Backup &amp; Restore
 
-ARK-launcher can back up your home layout and settings, so you can move to a new phone or recover after a reset. There are two options — a **file** you keep yourself, and optional **Google Drive** auto-backup.
+ARK-launcher can back up your home layout and settings to a **file you keep yourself**, so you can move to a new phone or recover after a reset.
 
-Open **Settings ▸ Backup** to find both.
+Open **Settings ▸ Backup** to find export and import.
+
+> **Since 0.7.12** the app has no Google Drive auto-backup any more (the launcher is now fully FOSS), and it opts out of Android's system backup — the file you export is the only backup. Backups you made to Drive with an older version stay in your Drive's app-data folder; remove them via Drive ▸ Settings ▸ Manage apps.
 
 ## What's included
 
@@ -12,20 +14,14 @@ A backup contains:
 - **pinned shortcuts** and placed **widgets**,
 - your **settings** (columns, labels, gestures, icon pack, status bar, and the rest).
 
-Device-specific data (Google Drive tokens, backup timestamps) is not included, so a restore never overwrites another device's Drive state.
+Device-specific bookkeeping (such as the last-backup timestamp) is not included.
 
 ## File backup (export / import)
 
-- **Export:** *Settings ▸ Backup ▸ Export* writes a `.json` file wherever you choose (Downloads, Drive, a file manager, …). Keep it somewhere safe.
+- **Export:** *Settings ▸ Backup ▸ Export* writes a `.json` file wherever you choose (Downloads, a cloud folder, a file manager, …). Keep it somewhere safe.
 - **Import:** *Settings ▸ Backup ▸ Import* reads a file you pick and restores it.
 
 A restore is a **full replace** of your current layout and settings.
-
-## Google Drive auto-backup
-
-- Turn on **Google Drive backup** and sign in. Backups are stored privately in your Drive **app-data folder** (they don't clutter your visible Drive).
-- Choose a schedule (daily or weekly) and optionally restrict it to **Wi-Fi only** and/or **while charging**.
-- **Restore from Drive:** the list shows each backup's **date and time**, with the newest marked **Latest**, so you always know which one to pick.
 
 ## Restoring widgets
 

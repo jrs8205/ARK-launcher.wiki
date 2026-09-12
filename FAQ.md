@@ -2,11 +2,11 @@
 
 ## Is it on the Play Store?
 
-Not currently. Download the signed APK from the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page. The app updates itself from new GitHub releases after that.
+Not currently. Download the signed APK from the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page. To update, install the newer APK from the same page (*Settings ▸ Updates ▸ Check for updates* opens it), or let [Obtainium](https://github.com/ImranR98/Obtainium) do it with this repository as the source. Since 0.7.12 there is no in-app updater.
 
 ## Is it free? Does it have ads or tracking?
 
-Yes, it's free and open-source (Apache-2.0). No ads, no analytics, no accounts. Network access is used only for the in-app updater and — if you enable it — Google Drive backup.
+Yes, it's free and open-source (Apache-2.0). No ads, no analytics, no accounts, and since 0.7.12 no Google libraries. Network access is used only for the weather in the clock widget (and a place-name lookup), and only if you grant location. See [PRIVACY.md](https://github.com/jrs8205/ARK-launcher/blob/main/PRIVACY.md).
 
 ## How do I set it as my default launcher? How do I switch back?
 

@@ -62,6 +62,7 @@ Configure these in *Settings ▸ Gestures*:
 - **Swipe up** → open the app drawer.
 - **Swipe down** → open the notification shade.
 - **Left-edge swipe** → launch an app of your choice.
+- **Double-tap** empty home-screen space → lock the screen (0.7.12+; uses a minimal accessibility service that reads nothing — enable it in the system accessibility settings).
 
 ## Status bar (optional)
 
@@ -77,4 +78,4 @@ From **Settings** you can adjust: home / dock / drawer **grid columns**, **label
 
 ## Keeping up to date
 
-The built-in updater checks GitHub releases in the background and installs updates with one tap. Configure the check frequency, and restrict it to Wi-Fi / while charging, in *Settings ▸ Updates*.
+Updates come from the [GitHub Releases](https://github.com/jrs8205/ARK-launcher/releases) page — *Settings ▸ Updates ▸ Check for updates* opens it — or automatically through [Obtainium](https://github.com/ImranR98/Obtainium) with this repository as the source. (The in-app updater was removed in 0.7.12.)
