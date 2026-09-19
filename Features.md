@@ -24,9 +24,10 @@ An optional **most-used apps** row can appear above the alphabetical list. You c
 
 ## Widgets
 
-- **Add** a widget from the empty-area menu (long-press the home background ▸ *Widgets*). The picker has its own search box.
-- **Resize** and **move** a widget: long-press it to enter edit mode, then drag the handles or the body. Use the arrow buttons to move it to another page.
-- **Reconfigure** widgets that support it, and stretch a widget to **full width** (edge to edge).
+- **Add** a widget from the empty-area menu (long-press the home background ▸ *Widgets*). The picker is a searchable gallery of large previews: **drag a preview** to the spot you want, or tap **Add**.
+- **Move** a widget in one gesture: long-press it and keep dragging. Hold it at a screen edge to change pages, or drop it on *Remove*. **Resize** it by long-pressing without moving, then dragging the handles; the arrow buttons also move it to another page.
+- **Reconfigure** widgets that support it. A widget can be resized up to the **full width** of the grid (edge to edge) with the side handles.
+- The built-in clock, battery and notifications widgets adapt their layout to their size; *Settings ▸ Home screen ▸ Themed backgrounds for built-in widgets* switches them from the translucent style to theme colours.
 - **Collection widgets** (chat lists, calendars, …) scroll in place.
 
 ## Clock & calendar widget

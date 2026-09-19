@@ -33,7 +33,7 @@ After the first install the launcher keeps itself up to date from new GitHub rel
 
 - Paged home screen with free icon placement and smooth drag-and-drop
 - App drawer with universal search (apps, settings, contacts, calculator)
-- Home-screen widgets — add, resize, move, reconfigure, stretch to full width
+- Home-screen widgets — preview picker, drag to place, move in one gesture, resize, reconfigure
 - **Third-party icon packs** and Material You themed icons
 - **Backup &amp; restore** to a file, including widgets
 - Configurable gestures, notification dots, folders, an optional status bar, and more
