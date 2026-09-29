@@ -53,7 +53,7 @@ A fresh install starts with a short intro: set ARK-launcher as your default laun
 
 - **[Third-party icon packs](Icon-Packs)** — apply an installed icon pack across home, dock, drawer and folders.
 - **Material You themed icons** — monochrome, tinted to your system colours (on supported Android versions).
-- **App-label text size and colour**, adjustable per your taste.
+- **App-label text size and colour**, adjustable per your taste, and **one- or two-line labels**: a *Two-line labels* switch for the home screen (off by default) and one for the app drawer (on by default) lets long names wrap instead of being cut off (0.7.16+).
 - **Rename apps** with custom labels, from the long-press menu.
 
 ## Gestures
@@ -75,7 +75,7 @@ An optional themed status bar shows the clock, live indicators (Wi-Fi, mobile si
 
 ## Customization summary
 
-From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, size, colour), **dock opacity**, the **page indicator**, **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, **drawer search** sources, and more.
+From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, one or two lines, size, colour), **dock opacity**, the **page indicator**, **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, **drawer search** sources, and more.
 
 ## Keeping up to date
 
