@@ -33,7 +33,7 @@ The launcher asks for a permission only when you enable the feature that needs i
 
 | Feature | Permission | How to grant |
 |---|---|---|
-| **Notification dots / badges** and status-bar notification icons | Notification access | Settings ▸ Notifications ▸ *Notification access* (a shortcut is provided in the app's settings) |
+| **Notification dots / badges**, status-bar notification icons, the notifications widget and the **People widget** | Notification access | Settings ▸ Notifications ▸ *Notification access* (a shortcut is provided in the app's settings; the People widget asks for it) |
 | **Status bar** mobile signal | Read phone state | Requested when you turn the status bar on |
 | **Contact search** in the drawer | Read contacts | Requested when you enable it in the drawer settings |
 

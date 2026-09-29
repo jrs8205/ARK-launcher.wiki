@@ -24,7 +24,7 @@ After the first install the launcher keeps itself up to date from new GitHub rel
 | Guide | What it covers |
 |---|---|
 | **[Getting Started](Getting-Started)** | Install, set as default, first-run onboarding, permissions |
-| **[Features](Features)** | Home &amp; dock, app drawer &amp; search, widgets, folders, gestures, customization |
+| **[Features](Features)** | Home &amp; dock, page menu, app drawer &amp; search, widgets, people widget, folders, gestures, customization |
 | **[Icon Packs](Icon-Packs)** | Apply a third-party icon pack across every surface |
 | **[Backup &amp; Restore](Backup-and-Restore)** | Export and import a backup file (layout, settings, widgets) |
 | **[FAQ &amp; Troubleshooting](FAQ)** | Common questions and fixes |
@@ -34,6 +34,7 @@ After the first install the launcher keeps itself up to date from new GitHub rel
 - Paged home screen with free icon placement and smooth drag-and-drop
 - App drawer with universal search (apps, settings, contacts, calculator)
 - Home-screen widgets — preview picker, drag to place, move in one gesture, resize, reconfigure
+- **People widget** — messages, missed calls and mail grouped by person, with optional batch delivery
 - **Third-party icon packs** and Material You themed icons
 - **Backup &amp; restore** to a file, including widgets
 - Configurable gestures, notification dots, folders, an optional status bar, and more

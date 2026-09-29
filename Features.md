@@ -9,7 +9,7 @@ A practical guide to what the launcher does and how to use it.
 - **Dock** of favourite apps at the bottom. Drag apps in and out; long-press and drag sideways to reorder.
 - **Remove** an item by dragging it up to the **Remove** pill at the top of the screen.
 - **Lock desktop** — a toggle in *Settings ▸ Home* that prevents accidental moving, removing, or adding of items. Taps still launch apps.
-- **Pages** are created only when you drop an icon onto a new one, and an optional page indicator shows your position.
+- **Pages** appear when you drop an icon onto a new one, and an optional page indicator shows your position. The **page menu** (long-press the home background, 0.8.0+) adds a page to the left or right, sets the **home page** (its dot wears a ring; HOME returns there and the launcher opens there) and removes an empty page. Pages you add stay even while empty.
 
 ## App drawer &amp; universal search
 
@@ -27,7 +27,7 @@ An optional **most-used apps** row can appear above the alphabetical list. You c
 - **Add** a widget from the empty-area menu (long-press the home background ▸ *Widgets*). The picker is a searchable gallery of large previews: **drag a preview** to the spot you want, or tap **Add**.
 - **Move** a widget in one gesture: long-press it and keep dragging. Hold it at a screen edge to change pages, or drop it on *Remove*. **Resize** it by long-pressing without moving, then dragging the handles; the arrow buttons also move it to another page.
 - **Reconfigure** widgets that support it. A widget can be resized up to the **full width** of the grid (edge to edge) with the side handles.
-- The built-in clock, battery and notifications widgets adapt their layout to their size; *Settings ▸ Home screen ▸ Themed backgrounds for built-in widgets* switches them from the translucent style to theme colours.
+- The built-in clock, battery, notifications and people widgets adapt their layout to their size; *Settings ▸ Home screen ▸ Themed backgrounds for built-in widgets* switches them from the translucent style to theme colours.
 - **Collection widgets** (chat lists, calendars, …) scroll in place.
 
 ## Clock & calendar widget
@@ -38,6 +38,18 @@ The launcher also has its own built-in widget: a large clock, the date, your **n
 - Long-press to move or resize — the content scales with the size.
 - Tap the clock to open your clock app, the date to open the calendar, and the event to open it in your calendar app.
 - The event row needs the *Calendar* permission and the weather a *coarse location* permission — both asked with a tap in the widget itself. The weather slot can be turned off in *Settings ▸ Home ▸ Weather in the widget*.
+
+## People widget (0.8.0+)
+
+A built-in widget (Widgets ▸ ARK-launcher ▸ People) that shows your **messages, missed calls and mail grouped by person**, across apps, as tiles. A tile is grey while quiet, takes the accent colour while something is unread (fading over two hours) and goes quiet again when dismissed; people you **pin** keep a tile even when quiet.
+
+- **Tap** opens the newest message in its app. **Swipe sideways** dismisses everything behind the tile. **Long-press** offers open, reply from the tile, call, dismiss, contact, pin, and *Link to a person…* for merging a differently spelled name into the right tile.
+- **Other apps' notifications** (news, deliveries, system) show as tiles grouped by app after the people; switch them off in *Settings ▸ Home screen*.
+- Tiles pack into the widget's footprint; whatever doesn't fit folds into a "+N" tile. Stretch the widget to the whole grid for a tile-only page.
+- **Privacy** (*Settings ▸ Home screen ▸ People widget privacy*): sender and message, sender only, or count only.
+- **Batch delivery** (off by default): messages from people who aren't pinned wait in the launcher until the times you set (default 08:00, 12:00, 17:00). Only the launcher's tiles, dots and status bar wait; Android's shade, sounds and pop-ups work normally. Pinned people, missed calls and one-time codes come through at once, and turning batching off releases everything.
+
+Needs notification access (the widget asks for it). Contacts are used only if contact search is already on. Everything stays on the device.
 
 ## First-run setup
 
@@ -72,10 +84,11 @@ An optional themed status bar shows the clock, live indicators (Wi-Fi, mobile si
 ## Notifications
 
 - **Notification dots / badges** on app icons — a plain dot or a Nova-style count. Needs notification access.
+- A built-in **notifications widget** (one row per app, tap to open) and the **[People widget](#people-widget-080)** (by person, with optional batch delivery).
 
 ## Customization summary
 
-From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, one or two lines, size, colour), **dock opacity**, the **page indicator**, **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, **drawer search** sources, and more.
+From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, one or two lines, size, colour), **dock opacity**, the **page indicator**, **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, the **people widget's privacy and batch delivery**, the **home page**, **drawer search** sources, and more.
 
 ## Keeping up to date
 
