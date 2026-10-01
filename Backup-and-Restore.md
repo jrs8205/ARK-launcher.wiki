@@ -18,7 +18,7 @@ Device-specific bookkeeping (such as the last-backup timestamp) is not included.
 
 ## File backup (export / import)
 
-- **Export:** *Settings ▸ Backup ▸ Export* writes a `.json` file wherever you choose (Downloads, a cloud folder, a file manager, …). Keep it somewhere safe.
+- **Export:** *Settings ▸ Backup ▸ Export* writes a `.json` file wherever you choose (Downloads, a cloud folder, a file manager, …). Keep it somewhere safe. From 0.8.2 the suggested file name carries the date and time (`ARK-launcher-backup-2026-10-01_08-40.json`), so each backup gets its own name.
 - **Import:** *Settings ▸ Backup ▸ Import* reads a file you pick and restores it.
 
 A restore is a **full replace** of your current layout and settings.
