@@ -25,7 +25,7 @@ An optional **most-used apps** row can appear above the alphabetical list. You c
 ## Widgets
 
 - **Add** a widget from the empty-area menu (long-press the home background ▸ *Widgets*). The picker is a searchable gallery of large previews: **drag a preview** to the spot you want, or tap **Add**.
-- **Move** a widget in one gesture: long-press it and keep dragging. Hold it at a screen edge to change pages, or drop it on *Remove*. **Resize** it by long-pressing without moving, then dragging the handles; the arrow buttons also move it to another page.
+- **Move** a widget in one gesture: long-press it and keep dragging. Hold it at a screen edge to change pages, or drop it on *Remove*. **Resize** it by long-pressing without moving, then dragging the handles.
 - **Reconfigure** widgets that support it. A widget can be resized up to the **full width** of the grid (edge to edge) with the side handles.
 - The built-in clock, battery, notifications and people widgets adapt their layout to their size; *Settings ▸ Home screen ▸ Themed backgrounds for built-in widgets* switches them from the translucent style to theme colours.
 - **Collection widgets** (chat lists, calendars, …) scroll in place.
@@ -38,6 +38,7 @@ The launcher also has its own built-in widget: a large clock, the date, your **n
 - Long-press to move or resize — the content scales with the size.
 - Tap the clock to open your clock app, the date to open the calendar, and the event to open it in your calendar app.
 - The event row needs the *Calendar* permission and the weather a *coarse location* permission — both asked with a tap in the widget itself. The weather slot can be turned off in *Settings ▸ Home ▸ Weather in the widget*.
+- The place name comes from your phone's own location service. Some phones have none; on those, *Settings ▸ Home ▸ Place name from the internet* (0.8.3+, off by default) looks it up from [BigDataCloud](https://www.bigdatacloud.com/) instead.
 
 ## People widget (0.8.0+)
 

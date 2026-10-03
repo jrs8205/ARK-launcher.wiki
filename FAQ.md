@@ -6,7 +6,7 @@ Not currently. Download the signed APK from the [Releases](https://github.com/jr
 
 ## Is it free? Does it have ads or tracking?
 
-Yes, it's free and open-source (Apache-2.0). No ads, no analytics, no accounts, and since 0.7.12 no Google libraries. Network access is used only for the weather in the clock widget (and a place-name lookup), and only if you grant location. See [PRIVACY.md](https://github.com/jrs8205/ARK-launcher/blob/main/PRIVACY.md).
+Yes, it's free and open-source (Apache-2.0). No ads, no analytics, no accounts, and since 0.7.12 no Google libraries. Network access is used only for the weather in the clock widget (plus an optional place-name lookup you can turn on), and only if you grant location. See [PRIVACY.md](https://github.com/jrs8205/ARK-launcher/blob/main/PRIVACY.md).
 
 ## How do I set it as my default launcher? How do I switch back?
 
