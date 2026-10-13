@@ -93,4 +93,4 @@ From **Settings** you can adjust: home / dock / drawer **grid columns**, **label
 
 ## Keeping up to date
 
-Updates come from the [GitHub Releases](https://github.com/jrs8205/ARK-launcher/releases) page — *Settings ▸ Updates ▸ Check for updates* opens it — or automatically through [Obtainium](https://github.com/ImranR98/Obtainium) with this repository as the source. (The in-app updater was removed in 0.7.12.)
+Updates come from the [GitHub Releases](https://github.com/jrs8205/ARK-launcher/releases) page — *Settings ▸ Updates ▸ Check for updates* opens it — or automatically through [F-Droid](https://f-droid.org/packages/org.arkikeskus.launcher/), or [Obtainium](https://github.com/ImranR98/Obtainium) with this repository as the source. (The in-app updater was removed in 0.7.12.)

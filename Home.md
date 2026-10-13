@@ -13,11 +13,11 @@ This wiki is the user guide. For the project overview and developer notes, see t
 
 ## Get started
 
-1. **[Download the latest APK](https://github.com/jrs8205/ARK-launcher/releases/latest)** and install it (Android 11 / API 30 or newer).
+1. **[Download the latest APK](https://github.com/jrs8205/ARK-launcher/releases/latest)** and install it, or get it from [F-Droid](https://f-droid.org/packages/org.arkikeskus.launcher/) (Android 11 / API 30 or newer).
 2. Open the app and tap **Set as default launcher**, or set it from Android's *Settings ▸ Apps ▸ Default apps ▸ Home app*.
 3. See **[Getting Started](Getting-Started)** for the full first-run walkthrough.
 
-After the first install the launcher keeps itself up to date from new GitHub releases — it notifies you and installs with one tap.
+Updates come from the GitHub Releases page, or automatically through F-Droid or [Obtainium](https://github.com/ImranR98/Obtainium).
 
 ## What's inside
 

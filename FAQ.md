@@ -2,7 +2,7 @@
 
 ## Is it on the Play Store?
 
-Not currently. Download the signed APK from the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page. To update, install the newer APK from the same page (*Settings ▸ Updates ▸ Check for updates* opens it), or let [Obtainium](https://github.com/ImranR98/Obtainium) do it with this repository as the source. Since 0.7.12 there is no in-app updater.
+Not currently, but it is on [F-Droid](https://f-droid.org/packages/org.arkikeskus.launcher/). You can also download the signed APK from the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page. To update, install the newer APK from the same page (*Settings ▸ Updates ▸ Check for updates* opens it), or let [Obtainium](https://github.com/ImranR98/Obtainium) do it with this repository as the source. Since 0.7.12 there is no in-app updater.
 
 ## Is it free? Does it have ads or tracking?
 

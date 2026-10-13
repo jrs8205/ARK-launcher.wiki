@@ -2,14 +2,14 @@
 
 ## 1. Install
 
-ARK-launcher is distributed as a signed APK on the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page (it is not on the Play Store).
+ARK-launcher is distributed as a signed APK on the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page (it is not on the Play Store). It is also on [F-Droid](https://f-droid.org/packages/org.arkikeskus.launcher/), which ships the same signed APK.
 
 1. On your Android device, open the [latest release](https://github.com/jrs8205/ARK-launcher/releases/latest) and download the `.apk` asset.
 2. Open the downloaded file. Android will ask to allow installing from this source the first time — allow it, then install.
 
 **Requirements:** Android 11 (API 30) or newer.
 
-Every release is built with R8 and signed with the same key, so a newer APK always installs cleanly over the old one. To update, install the newer APK from the Releases page (*Settings ▸ Updates ▸ Check for updates* opens it) or use [Obtainium](https://github.com/ImranR98/Obtainium).
+Every release is built with R8 and signed with the same key, so a newer APK always installs cleanly over the old one. To update, install the newer APK from the Releases page (*Settings ▸ Updates ▸ Check for updates* opens it), or use F-Droid or [Obtainium](https://github.com/ImranR98/Obtainium).
 
 ## 2. Set it as the default launcher
 

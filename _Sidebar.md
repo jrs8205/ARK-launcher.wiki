@@ -11,6 +11,8 @@
 
 [Latest release ↗](https://github.com/jrs8205/ARK-launcher/releases/latest)
 
+[F-Droid ↗](https://f-droid.org/packages/org.arkikeskus.launcher/)
+
 [Discussions ↗](https://github.com/jrs8205/ARK-launcher/discussions)
 
 [Telegram group ↗](https://t.me/ARKlauncher)
