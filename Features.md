@@ -9,7 +9,7 @@ A practical guide to what the launcher does and how to use it.
 - **Dock** of favourite apps at the bottom. Drag apps in and out; long-press and drag sideways to reorder.
 - **Remove** an item by dragging it up to the **Remove** pill at the top of the screen.
 - **Lock desktop** — a toggle in *Settings ▸ Home* that prevents accidental moving, removing, or adding of items. Taps still launch apps.
-- **Pages** appear when you drop an icon onto a new one, and an optional page indicator shows your position. The **page menu** (long-press the home background, 0.8.0+) adds a page to the left or right, sets the **home page** (its dot wears a ring; HOME returns there and the launcher opens there) and removes an empty page. Pages you add stay even while empty.
+- **Pages** appear when you drop an icon onto a new one, and an optional page indicator shows your position. The **page menu** (long-press the home background, 0.8.0+) adds a page to the left or right, sets the **home page** (its dot wears a ring, or shows a house icon if you pick that under Settings ▸ Home ▸ *Home page marker*, 0.8.6+; HOME returns there and the launcher opens there) and removes an empty page. Pages you add stay even while empty.
 
 ## App drawer &amp; universal search
 
@@ -89,7 +89,7 @@ An optional themed status bar shows the clock, live indicators (Wi-Fi, mobile si
 
 ## Customization summary
 
-From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, one or two lines, size, colour), **dock opacity**, the **page indicator**, **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, the **people widget's privacy and batch delivery**, the **home page**, **drawer search** sources, and more.
+From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, one or two lines, size, colour), **dock opacity**, the **page indicator** and its **home page marker** (ring or house icon), **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, the **people widget's privacy and batch delivery**, the **home page**, **drawer search** sources, and more.
 
 ## Keeping up to date
 
