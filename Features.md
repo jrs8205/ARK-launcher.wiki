@@ -9,7 +9,8 @@ A practical guide to what the launcher does and how to use it.
 - **Dock** of favourite apps at the bottom. Drag apps in and out; long-press and drag sideways to reorder.
 - **Remove** an item by dragging it up to the **Remove** pill at the top of the screen.
 - **Lock desktop** — a toggle in *Settings ▸ Home* that prevents accidental moving, removing, or adding of items. Taps still launch apps.
-- **Pages** appear when you drop an icon onto a new one, and an optional page indicator shows your position. The **page menu** (long-press the home background, 0.8.0+) adds a page to the left or right, sets the **home page** (its dot wears a ring, or shows a house icon if you pick that under Settings ▸ Home ▸ *Home page marker*, 0.8.6+; HOME returns there and the launcher opens there) and removes an empty page. Pages you add stay even while empty.
+- **Pages** appear when you drop an icon onto a new one, and an optional page indicator shows your position (its dots have a soft shadow, so they show on light wallpapers too, 0.8.8+). The **page menu** (long-press the home background, 0.8.0+) adds a page to the left or right, sets the **home page** (its dot wears a ring, or shows a house icon if you pick that under Settings ▸ Home ▸ *Home page marker*, 0.8.6+; HOME returns there and the launcher opens there) and removes an empty page. Pages you add stay even while empty.
+- **Infinite scrolling** (0.8.8+, on by default; *Settings ▸ Home screen ▸ Infinite scrolling*): after the last page comes the first again, in both directions, following your finger. Dragging is unchanged: a drag never wraps, and holding an icon at the right edge still opens a new page. With a *Left edge* app set, the swipe right on the first page keeps opening it, so the first page wraps only forwards. With infinite scrolling off, or with a single page, both ends stop with Android's edge stretch and show *No more pages*.
 
 ## App drawer &amp; universal search
 
@@ -55,6 +56,8 @@ Needs notification access (the widget asks for it). Contacts are used only if co
 ## First-run setup
 
 A fresh install starts with a short intro: set ARK-launcher as your default launcher, learn the core gestures and grant the permissions in one place (you can skip it — everything is still asked in context where it's needed). New installs also start with a ready-made dock: phone, messages, settings, browser and camera.
+
+Until ARK-launcher is your default home app, a card on the home screen offers to set it. *Not now* closes it for good on that phone (0.8.8+); *Settings ▸ Set as default launcher* stays available.
 - Widgets are included in backups — see [Backup &amp; Restore](Backup-and-Restore).
 
 ## Folders
@@ -89,7 +92,7 @@ An optional themed status bar shows the clock, live indicators (Wi-Fi, mobile si
 
 ## Customization summary
 
-From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, one or two lines, size, colour), **dock opacity**, the **page indicator** and its **home page marker** (ring or house icon), **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, the **people widget's privacy and batch delivery**, the **home page**, **drawer search** sources, and more.
+From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, one or two lines, size, colour), **dock opacity**, the **page indicator** and its **home page marker** (ring or house icon), **infinite scrolling**, **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, the **people widget's privacy and batch delivery**, the **home page**, **drawer search** sources, and more.
 
 ## Keeping up to date
 

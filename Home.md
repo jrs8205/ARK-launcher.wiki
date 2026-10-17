@@ -31,7 +31,7 @@ Updates come from the GitHub Releases page, or automatically through F-Droid or 
 
 ## Highlights
 
-- Paged home screen with free icon placement and smooth drag-and-drop
+- Paged home screen with free icon placement, smooth drag-and-drop and infinite scrolling
 - App drawer with universal search (apps, settings, contacts, calculator)
 - Home-screen widgets — preview picker, drag to place, move in one gesture, resize, reconfigure
 - **People widget** — messages, missed calls and mail grouped by person, with optional batch delivery
