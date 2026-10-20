@@ -9,6 +9,8 @@ A practical guide to what the launcher does and how to use it.
 - **Dock** of favourite apps at the bottom. Drag apps in and out; long-press and drag sideways to reorder.
 - **Remove** an item by dragging it up to the **Remove** pill at the top of the screen.
 - **Lock desktop** — a toggle in *Settings ▸ Home* that prevents accidental moving, removing, or adding of items. Taps still launch apps.
+- **App menu** — long-press an icon for app info, rename, remove, uninstall and the app's **shortcuts**, picked the way Pixel Launcher does (0.8.9+): the app's fixed shortcuts first, then up to two dynamic ones, each with its own icon. Pinned shortcuts follow the app's changes: a new name or icon shows at once, a disabled one turns grey and explains itself on tap, and one the system no longer has is removed. An app with home-screen widgets also gets a **Widgets** row that opens the widget picker on that app's widgets (0.8.9+; on the home screen, in the dock, inside a folder and in the app drawer).
+- **Other apps can add to the home screen** (0.8.9+): a browser's *Add to Home screen* or *Install app*, a conversation shortcut from a chat app, an app's own *Add widget* button. ARK-launcher shows its own confirmation with the app's name, a preview and the size, then puts the item on the first free spot — a new page at the end if every page is full. Nothing already on the home screen moves. A locked desktop, a work-profile widget, a widget too big for the grid or a full home screen is explained instead of added.
 - **Pages** appear when you drop an icon onto a new one, and an optional page indicator shows your position (its dots have a soft shadow, so they show on light wallpapers too, 0.8.8+). The **page menu** (long-press the home background, 0.8.0+) adds a page to the left or right, sets the **home page** (its dot wears a ring, or shows a house icon if you pick that under Settings ▸ Home ▸ *Home page marker*, 0.8.6+; HOME returns there and the launcher opens there) and removes an empty page. Pages you add stay even while empty.
 - **Infinite scrolling** (0.8.8+, on by default; *Settings ▸ Home screen ▸ Infinite scrolling*): after the last page comes the first again, in both directions, following your finger. Dragging is unchanged: a drag never wraps, and holding an icon at the right edge still opens a new page. With a *Left edge* app set, the swipe right on the first page keeps opening it, so the first page wraps only forwards. With infinite scrolling off, or with a single page, both ends stop with Android's edge stretch and show *No more pages*.
 
@@ -62,7 +64,7 @@ Until ARK-launcher is your default home app, a card on the home screen offers to
 
 ## Folders
 
-- **On the home screen:** drop one app onto another to create a folder. Open it to rename, launch, or remove apps; drag a folder like any icon.
+- **On the home screen:** drop one app onto another to create a folder — from the home screen, from the app drawer or from the dock (0.8.9+); dropping an app onto a folder adds it there. Open a folder to rename or launch apps; drag a folder like any icon. **Long-press an app inside the open folder** for the same menu as on the home screen — app info, rename, *Remove from folder*, uninstall and the app's shortcuts (0.8.9+).
 - **In the app drawer:** create drawer folders from *Settings ▸ Drawer* to group apps in the drawer itself.
 
 ## Icons
@@ -80,6 +82,7 @@ Configure these in *Settings ▸ Gestures*:
 - **Swipe down** → open the notification shade.
 - **Left-edge swipe** → launch an app of your choice.
 - **Double-tap** empty home-screen space → lock the screen (0.7.12+; uses a minimal accessibility service that reads nothing — enable it in the system accessibility settings).
+- **Back** (gesture or button) on the bare home screen does nothing (0.8.9+). Overlays still close first: the drawer, an open folder, a menu.
 
 ## Status bar (optional)
 
