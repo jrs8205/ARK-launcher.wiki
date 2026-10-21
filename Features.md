@@ -72,7 +72,7 @@ Until ARK-launcher is your default home app, a card on the home screen offers to
 
 - **[Third-party icon packs](Icon-Packs)** — apply an installed icon pack across home, dock, drawer and folders.
 - **Material You themed icons** — monochrome, tinted to your system colours (on supported Android versions).
-- **Icon size** — the *Icon size* slider in Settings (80–130 %) scales the icons on the home screen, in the dock and in the app drawer; an icon never grows past its cell (0.9.0+).
+- **Icon size** — the *Icon size* slider in Settings (80–130 %) scales the icons on the home screen, in the dock and in the app drawer; an icon never grows past its cell (0.9.0+). The size sliders (icon, label text, notification badge) show their value as a percent, move in 5 % steps with a small tick, and a *Default* button appears whenever the value is off 100 % (0.9.1+).
 - **App-label text size and colour**, adjustable per your taste, and **one- or two-line labels**: a *Two-line labels* switch for the home screen (off by default) and one for the app drawer (on by default) lets long names wrap instead of being cut off (0.7.16+).
 - **Rename apps** with custom labels, from the long-press menu.
 
@@ -85,6 +85,7 @@ Configure these in *Settings ▸ Gestures*:
 - **Left-edge swipe** → launch an app of your choice.
 - **Double-tap** empty home-screen space → lock the screen (0.7.12+; uses a minimal accessibility service that reads nothing — enable it in the system accessibility settings).
 - **Back** (gesture or button) on the bare home screen does nothing (0.8.9+). Overlays still close first: the drawer, an open folder, a menu.
+- **Long-press delay** (0.9.1+) — how long an icon is held before its menu opens or it can be moved, from half to twice your phone's own delay, shown in milliseconds; a *Default* button returns to the system delay. It applies everywhere in the launcher (home screen, dock, folders, app drawer, widgets); Android's accessibility *Touch & hold delay* still works underneath it.
 
 ## Status bar (optional)
 
