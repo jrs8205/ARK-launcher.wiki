@@ -65,12 +65,14 @@ Until ARK-launcher is your default home app, a card on the home screen offers to
 ## Folders
 
 - **On the home screen:** drop one app onto another to create a folder — from the home screen, from the app drawer or from the dock (0.8.9+); dropping an app onto a folder adds it there. Open a folder to rename or launch apps; drag a folder like any icon. **Long-press an app inside the open folder** for the same menu as on the home screen — app info, rename, *Remove from folder*, uninstall and the app's shortcuts (0.8.9+).
+- **Rearrange and take out (0.9.0+):** the open folder is a card over the home screen; its name is edited at the top, and Back or a tap outside closes it. Long-press an app and **drag it to another slot** to reorder the folder — the other apps slide out of the way. **Drag it past the folder's edge** to drop it on a home cell (onto another app makes a folder, onto a folder adds it there), on the dock when there is room, or on *Remove* at the top to take it off the home screen; the folder closes after the drop. A folder left with one app turns back into that app's icon. Screen readers stay inside the open folder: the home screen behind it is out of reach until it closes.
 - **In the app drawer:** create drawer folders from *Settings ▸ Drawer* to group apps in the drawer itself.
 
 ## Icons
 
 - **[Third-party icon packs](Icon-Packs)** — apply an installed icon pack across home, dock, drawer and folders.
 - **Material You themed icons** — monochrome, tinted to your system colours (on supported Android versions).
+- **Icon size** — the *Icon size* slider in Settings (80–130 %) scales the icons on the home screen, in the dock and in the app drawer; an icon never grows past its cell (0.9.0+).
 - **App-label text size and colour**, adjustable per your taste, and **one- or two-line labels**: a *Two-line labels* switch for the home screen (off by default) and one for the app drawer (on by default) lets long names wrap instead of being cut off (0.7.16+).
 - **Rename apps** with custom labels, from the long-press menu.
 

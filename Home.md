@@ -37,7 +37,8 @@ Updates come from the GitHub Releases page, or automatically through F-Droid or 
 - **People widget** — messages, missed calls and mail grouped by person, with optional batch delivery
 - **Third-party icon packs** and Material You themed icons
 - **Backup &amp; restore** to a file, including widgets
-- Configurable gestures, notification dots, folders, an optional status bar, and more
+- Folders you can rearrange by dragging, and drag apps out of; an icon size setting
+- Configurable gestures, notification dots, an optional status bar, and more
 
 ## Feedback
 
