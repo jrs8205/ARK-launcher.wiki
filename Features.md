@@ -25,6 +25,8 @@ Swipe up to open the drawer. The single search box finds:
 
 An optional **most-used apps** row can appear above the alphabetical list. You can also **hide apps** from the drawer and restore them later from settings. By default the drawer reopens scrolled back to the top on every open; turn off *Settings ▸ Drawer ▸ Always open at top* if you'd rather it remembers your last scroll position.
 
+**Work profile (0.9.2+).** When the phone has a work profile, the drawer shows **Personal | Work** tabs under the search box. The Work tab lists the work profile's apps with the work badge, and a floating **Pause work apps** button pauses the profile; while it is paused, a card with **Unpause** replaces the grid (pausing needs ARK-launcher as the default home app). Search covers both profiles. The tabs appear and disappear on their own as the profile is set up, paused or removed; without a work profile the drawer looks as before.
+
 ## Widgets
 
 - **Add** a widget from the empty-area menu (long-press the home background ▸ *Widgets*). The picker is a searchable gallery of large previews: **drag a preview** to the spot you want, or tap **Add**.
