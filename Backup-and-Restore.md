@@ -20,6 +20,8 @@ Device-specific bookkeeping (such as the last-backup timestamp) is not included.
 
 - **Export:** *Settings ▸ Backup ▸ Export* writes a `.json` file wherever you choose (Downloads, a cloud folder, a file manager, …). Keep it somewhere safe. From 0.8.2 the suggested file name carries the date and time (`ARK-launcher-backup-2026-10-01_08-40.json`), so each backup gets its own name.
 - **Import:** *Settings ▸ Backup ▸ Import* reads a file you pick and restores it.
+- **Open with / Share** (0.9.3+): open a backup `.json` from a file manager, or share it from another app, and choose ARK-launcher — it asks before it restores. On Android 12 and later other apps' overlays are hidden while that dialog is shown, so none can cover or trick it.
+- If Android's storage service blocks reading the file, ARK says so instead of failing silently: pick the file from *Downloads* instead of the phone's storage folders, or open it with ARK-launcher from another file manager app (0.9.3+).
 
 A restore is a **full replace** of your current layout and settings.
 

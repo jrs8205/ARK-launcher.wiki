@@ -35,9 +35,10 @@ Updates come from the GitHub Releases page, or automatically through F-Droid or 
 - App drawer with universal search (apps, settings, contacts, calculator)
 - Home-screen widgets — preview picker, drag to place, move in one gesture, resize, reconfigure
 - **People widget** — messages, missed calls and mail grouped by person, with optional batch delivery
-- **Third-party icon packs** and Material You themed icons
+- **Third-party icon packs**, Material You themed icons, and your own icon and name for any app or folder
 - **Backup &amp; restore** to a file, including widgets
 - Folders you can rearrange by dragging, and drag apps out of; an icon size setting
+- Lock and unlock sounds you pick, apps that open with a zoom from their icon
 - Configurable gestures, notification dots, an optional status bar, and more
 
 ## Feedback

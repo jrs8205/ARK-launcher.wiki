@@ -9,8 +9,10 @@ A practical guide to what the launcher does and how to use it.
 - **Dock** of favourite apps at the bottom. Drag apps in and out; long-press and drag sideways to reorder.
 - **Remove** an item by dragging it up to the **Remove** pill at the top of the screen.
 - **Lock desktop** — a toggle in *Settings ▸ Home* that prevents accidental moving, removing, or adding of items. Taps still launch apps.
-- **App menu** — long-press an icon for app info, rename, remove, uninstall and the app's **shortcuts**, picked the way Pixel Launcher does (0.8.9+): the app's fixed shortcuts first, then up to two dynamic ones, each with its own icon. Pinned shortcuts follow the app's changes: a new name or icon shows at once, a disabled one turns grey and explains itself on tap, and one the system no longer has is removed. An app with home-screen widgets also gets a **Widgets** row that opens the widget picker on that app's widgets (0.8.9+; on the home screen, in the dock, inside a folder and in the app drawer).
+- **App menu** — long-press an icon for app info, **Edit** (its icon and name, 0.9.3+; *Rename* before), remove, uninstall and the app's **shortcuts**, picked the way Pixel Launcher does (0.8.9+): the app's fixed shortcuts first, then up to two dynamic ones, each with its own icon. Pinned shortcuts follow the app's changes: a new name or icon shows at once, a disabled one turns grey and explains itself on tap, and one the system no longer has is removed. An app with home-screen widgets also gets a **Widgets** row that opens the widget picker on that app's widgets (0.8.9+; on the home screen, in the dock, inside a folder and in the app drawer).
 - **Other apps can add to the home screen** (0.8.9+): a browser's *Add to Home screen* or *Install app*, a conversation shortcut from a chat app, an app's own *Add widget* button. ARK-launcher shows its own confirmation with the app's name, a preview and the size, then puts the item on the first free spot — a new page at the end if every page is full. Nothing already on the home screen moves. A locked desktop, a work-profile widget, a widget too big for the grid or a full home screen is explained instead of added.
+- **The menu opens while you hold** (0.9.3+): an icon's menu opens as soon as the icon lifts under your finger after the long-press delay — no need to let go; move on from there to drag the icon instead.
+- **Opening animation** (0.9.3+): an app opens with a zoom from the icon you tapped — on the home screen, the dock, in folders, the app drawer and its search — as in Pixel Launcher.
 - **Pages** appear when you drop an icon onto a new one, and an optional page indicator shows your position (its dots have a soft shadow, so they show on light wallpapers too, 0.8.8+). The **page menu** (long-press the home background, 0.8.0+) adds a page to the left or right, sets the **home page** (its dot wears a ring, or shows a house icon if you pick that under Settings ▸ Home ▸ *Home page marker*, 0.8.6+; HOME returns there and the launcher opens there) and removes an empty page. Pages you add stay even while empty.
 - **Infinite scrolling** (0.8.8+, on by default; *Settings ▸ Home screen ▸ Infinite scrolling*): after the last page comes the first again, in both directions, following your finger. Dragging is unchanged: a drag never wraps, and holding an icon at the right edge still opens a new page. With a *Left edge* app set, the swipe right on the first page keeps opening it, so the first page wraps only forwards. With infinite scrolling off, or with a single page, both ends stop with Android's edge stretch and show *No more pages*.
 
@@ -23,7 +25,7 @@ Swipe up to open the drawer. The single search box finds:
 - **contacts** (opt-in; needs the *Read contacts* permission),
 - a **calculator / unit converter** — type `12*7` or `100 cm to in`.
 
-An optional **most-used apps** row can appear above the alphabetical list. You can also **hide apps** from the drawer and restore them later from settings. By default the drawer reopens scrolled back to the top on every open; turn off *Settings ▸ Drawer ▸ Always open at top* if you'd rather it remembers your last scroll position.
+An optional **most-used apps** row can appear above the alphabetical list. You can also **hide apps** from the drawer and restore them later from settings. By default the drawer reopens scrolled back to the top on every open; turn off *Settings ▸ Drawer ▸ Always open at top* if you'd rather it remembers your last scroll position. The drawer opens with a soft top edge — rounded corners and a shadow that square off as it opens — and the home screen dims behind it (0.9.3+).
 
 **Work profile (0.9.2+).** When the phone has a work profile, the drawer shows **Personal | Work** tabs under the search box. The Work tab lists the work profile's apps with the work badge, and a floating **Pause work apps** button pauses the profile; while it is paused, a card with **Unpause** replaces the grid (pausing needs ARK-launcher as the default home app). Search covers both profiles. The tabs appear and disappear on their own as the profile is set up, paused or removed; without a work profile the drawer looks as before.
 
@@ -66,7 +68,7 @@ Until ARK-launcher is your default home app, a card on the home screen offers to
 
 ## Folders
 
-- **On the home screen:** drop one app onto another to create a folder — from the home screen, from the app drawer or from the dock (0.8.9+); dropping an app onto a folder adds it there. Open a folder to rename or launch apps; drag a folder like any icon. **Long-press an app inside the open folder** for the same menu as on the home screen — app info, rename, *Remove from folder*, uninstall and the app's shortcuts (0.8.9+).
+- **On the home screen:** drop one app onto another to create a folder — from the home screen, from the app drawer or from the dock (0.8.9+); dropping an app onto a folder adds it there. Open a folder to rename or launch apps; drag a folder like any icon. The icon beside the open folder's name gives the folder **an icon of its own** in place of the preview of its apps — from an icon pack or a gallery picture, saved at once; *Original* brings the preview back (0.9.3+, home and drawer folders). **Long-press an app inside the open folder** for the same menu as on the home screen — app info, rename, *Remove from folder*, uninstall and the app's shortcuts (0.8.9+).
 - **Rearrange and take out (0.9.0+):** the open folder is a card over the home screen; its name is edited at the top, and Back or a tap outside closes it. Long-press an app and **drag it to another slot** to reorder the folder — the other apps slide out of the way. **Drag it past the folder's edge** to drop it on a home cell (onto another app makes a folder, onto a folder adds it there), on the dock when there is room, or on *Remove* at the top to take it off the home screen; the folder closes after the drop. A folder left with one app turns back into that app's icon. Screen readers stay inside the open folder: the home screen behind it is out of reach until it closes.
 - **In the app drawer:** create drawer folders from *Settings ▸ Drawer* to group apps in the drawer itself.
 
@@ -76,7 +78,7 @@ Until ARK-launcher is your default home app, a card on the home screen offers to
 - **Material You themed icons** — monochrome, tinted to your system colours (on supported Android versions).
 - **Icon size** — the *Icon size* slider in Settings (80–130 %) scales the icons on the home screen, in the dock and in the app drawer; an icon never grows past its cell (0.9.0+). The size sliders (icon, label text, notification badge) show their value as a percent, move in 5 % steps with a small tick, and a *Default* button appears whenever the value is off 100 % (0.9.1+).
 - **App-label text size and colour**, adjustable per your taste, and **one- or two-line labels**: a *Two-line labels* switch for the home screen (off by default) and one for the app drawer (on by default) lets long names wrap instead of being cut off (0.7.16+).
-- **Rename apps** with custom labels, from the long-press menu.
+- **Your own icon and name for an app** (0.9.3+) — *Edit* in the long-press menu shows the app's icon and name: type a new name, or tap the icon to pick another — *Original*, a picture *From gallery* (cut to your phone's icon shape) or any icon of an installed icon pack, with a search and the pack's own match for the app first, marked *Suggested*. The picked icon shows everywhere the app does (home, dock, drawer, folders, search). *Reset to default* brings back the app's own name and icon. An icon from a pack travels in a backup; a gallery picture stays on the phone.
 
 ## Gestures
 
@@ -91,7 +93,13 @@ Configure these in *Settings ▸ Gestures*:
 
 ## Status bar (optional)
 
-An optional themed status bar shows the clock, live indicators (Wi-Fi, mobile signal, Bluetooth, battery, alarm, Do-Not-Disturb, and more) and notification icons, with dynamic colours. Turn it on in *Settings ▸ Home*, and optionally hide the system status bar for a full-screen look. You can adjust the darkness of the bar's background.
+An optional themed status bar shows the clock, live indicators (Wi-Fi, mobile signal, Bluetooth, battery, alarm, Do-Not-Disturb, and more) and notification icons, with dynamic colours. Turn it on in *Settings ▸ Home*, and optionally hide the system status bar for a full-screen look. The darkness of the bar's background reads as a percent — 0 % transparent to 100 % solid, in 5 % steps, with a chip back to the 60 % default (0.9.3+).
+
+The phone's own status bar icons (clock, battery, signal) follow what is behind them — the wallpaper, ARK's own bar or the open app drawer — instead of the phone's light or dark mode, so they stay readable on any wallpaper (0.9.3+).
+
+## Lock and unlock sounds (0.9.3+)
+
+*Settings ▸ Sounds ▸ Lock and unlock sounds* (off by default) plays a sound of your own when the phone locks and when you unlock it — each picked from a file (mp3, wav, ogg, m4a, flac, …) or from the phone's own sounds, with a play button to try it. Sounds play at the system sounds volume, are cut at 3 seconds with a short fade, and never play when the phone is silent or on vibrate, in Do not disturb or during a call. Android doesn't let an app change or mute the phone's own lock sound, so the setting links to the system's sound settings for that.
 
 ## Notifications
 
