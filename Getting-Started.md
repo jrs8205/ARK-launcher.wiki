@@ -9,7 +9,7 @@ ARK-launcher is distributed as a signed APK on the [Releases](https://github.com
 
 **Requirements:** Android 11 (API 30) or newer.
 
-Every release is built with R8 and signed with the same key, so a newer APK always installs cleanly over the old one. To update, install the newer APK from the Releases page (*Settings ▸ Updates ▸ Check for updates* opens it), or use F-Droid or [Obtainium](https://github.com/ImranR98/Obtainium).
+Every release is built with R8 and signed with the same key, so a newer APK always installs cleanly over the old one. To update, install the newer APK from the Releases page (*Settings ▸ About and feedback ▸ Check for updates* opens it), or use F-Droid or [Obtainium](https://github.com/ImranR98/Obtainium).
 
 ## 2. Set it as the default launcher
 

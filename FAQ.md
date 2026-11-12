@@ -2,7 +2,7 @@
 
 ## Is it on the Play Store?
 
-Not currently, but it is on [F-Droid](https://f-droid.org/packages/org.arkikeskus.launcher/). You can also download the signed APK from the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page. To update, install the newer APK from the same page (*Settings ▸ Updates ▸ Check for updates* opens it), or let [Obtainium](https://github.com/ImranR98/Obtainium) do it with this repository as the source. Since 0.7.12 there is no in-app updater.
+Not currently, but it is on [F-Droid](https://f-droid.org/packages/org.arkikeskus.launcher/). You can also download the signed APK from the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page. To update, install the newer APK from the same page (*Settings ▸ About and feedback ▸ Check for updates* opens it), or let [Obtainium](https://github.com/ImranR98/Obtainium) do it with this repository as the source. Since 0.7.12 there is no in-app updater.
 
 ## Is it free? Does it have ads or tracking?
 
@@ -36,7 +36,7 @@ The status bar shows mobile signal only when a SIM with service is present. On a
 
 ## Can I stop it moving my icons around by accident?
 
-Turn on **Lock desktop** in *Settings ▸ Home*. Icons can't be moved, removed, or added while it's on; taps still launch apps.
+Turn on **Lock desktop** in *Settings ▸ Home screen*. Icons can't be moved, removed, or added while it's on; taps still launch apps.
 
 ## Which languages does the launcher speak, and how do I change it?
 
@@ -44,7 +44,7 @@ Since 0.8.4: English, Finnish, German, Spanish, French, Portuguese, Russian, Swe
 
 ## How do I report a bug or request a feature?
 
-For bugs, open an [issue](https://github.com/jrs8205/ARK-launcher/issues) on GitHub. For feature ideas, questions, and general feedback, use [**GitHub Discussions**](https://github.com/jrs8205/ARK-launcher/discussions) or the [**Telegram group**](https://t.me/ARKlauncher) — in English or Finnish. Both open straight from the app via *Settings ▸ Feedback*. Pull requests are welcome too.
+For bugs, open an [issue](https://github.com/jrs8205/ARK-launcher/issues) on GitHub. For feature ideas, questions, and general feedback, use [**GitHub Discussions**](https://github.com/jrs8205/ARK-launcher/discussions) or the [**r/ArkLauncher**](https://www.reddit.com/r/ArkLauncher/) community — in English or Finnish; release news goes out on the [**Telegram channel**](https://t.me/ARKLauncherUpdates). All three open straight from the app via *Settings ▸ About and feedback*. Pull requests are welcome too.
 
 ## How do I build it from source?
 

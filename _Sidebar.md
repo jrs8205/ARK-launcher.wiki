@@ -15,4 +15,6 @@
 
 [Discussions ↗](https://github.com/jrs8205/ARK-launcher/discussions)
 
-[Telegram group ↗](https://t.me/ARKlauncher)
+[Reddit ↗](https://www.reddit.com/r/ArkLauncher/)
+
+[Telegram channel ↗](https://t.me/ARKLauncherUpdates)

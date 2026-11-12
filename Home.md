@@ -37,13 +37,15 @@ Updates come from the GitHub Releases page, or automatically through F-Droid or 
 - **People widget** — messages, missed calls and mail grouped by person, with optional batch delivery
 - **Third-party icon packs**, Material You themed icons, and your own icon and name for any app or folder
 - **Backup &amp; restore** to a file, including widgets
-- Folders you can rearrange by dragging, and drag apps out of; an icon size setting
+- Folders on the home screen, in the dock and in the app drawer; rearrange by dragging, drag apps out, and give folders a look of their own
+- A glass layer over the wallpaper, a font for the whole launcher, and an app drawer with a colour or a picture of your own
+- Settings on a short main page of categories, with a search that opens the right page at the row
 - Lock and unlock sounds you pick, apps that open with a zoom from their icon
 - Configurable gestures, notification dots, an optional status bar, and more
 
 ## Feedback
 
-Questions, ideas, and general chat: [**GitHub Discussions**](https://github.com/jrs8205/ARK-launcher/discussions) or the [**Telegram group**](https://t.me/ARKlauncher) — in English or Finnish. Bug reports: [Issues](https://github.com/jrs8205/ARK-launcher/issues). Both are one tap away in the app: *Settings ▸ Feedback*.
+Questions, ideas, and general chat: [**GitHub Discussions**](https://github.com/jrs8205/ARK-launcher/discussions) or the [**r/ArkLauncher**](https://www.reddit.com/r/ArkLauncher/) community — in English or Finnish; release news goes out on the [**Telegram channel**](https://t.me/ARKLauncherUpdates). Bug reports: [Issues](https://github.com/jrs8205/ARK-launcher/issues). Discussions, the channel and Reddit are one tap away in the app: *Settings ▸ About and feedback*.
 
 ## License
 
