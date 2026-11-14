@@ -40,7 +40,7 @@ Turn on **Lock desktop** in *Settings ▸ Home screen*. Icons can't be moved, re
 
 ## Where is my private space?
 
-Since 1.1.0 (Android 15 and later) it is the **Private** tab in the app drawer, once ARK-launcher is your default launcher. If you hide it while it is locked, type "private space" in the drawer's search to open it. See **[Features ▸ App drawer](Features#app-drawer--universal-search)**.
+ARK-launcher shows Android's own private space; it does not create one. Set it up first in Android's settings (on a Pixel: *Settings ▸ Security & privacy ▸ Private space*). Since 1.1.0 (Android 15 and later) it is then the **Private** tab in the app drawer, once ARK-launcher is your default launcher. If you hide it while it is locked, type "private space" in the drawer's search to open it. See **[Features ▸ App drawer](Features#app-drawer--universal-search)**.
 
 ## Which languages does the launcher speak, and how do I change it?
 
