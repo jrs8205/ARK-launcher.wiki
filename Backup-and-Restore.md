@@ -14,7 +14,7 @@ A backup contains:
 - **pinned shortcuts** and placed **widgets**,
 - your **settings** (columns, labels, gestures, icon pack, status bar, and the rest).
 
-Device-specific bookkeeping (such as the last-backup timestamp) is not included.
+Device-specific bookkeeping (such as the last-backup timestamp) is not included. Nothing about the apps of a private space (Android 15 and later) is in a backup either. The base colour travels with the settings; with *Chameleon*, the colour is read from the new phone's own wallpaper.
 
 ## File backup (export / import)
 

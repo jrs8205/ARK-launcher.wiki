@@ -17,6 +17,7 @@ A practical guide to what the launcher does and how to use it.
 - **Infinite scrolling** (0.8.8+, on by default; *Settings ▸ Home screen ▸ Infinite scrolling*): after the last page comes the first again, in both directions, following your finger. Dragging is unchanged: a drag never wraps, and holding an icon at the right edge still opens a new page. With a *Left edge* app set, the swipe right on the first page keeps opening it, so the first page wraps only forwards. With infinite scrolling off, or with a single page, both ends stop with Android's edge stretch and show *No more pages*.
 - **Rows and page speed** (0.9.6+; *Settings ▸ Home screen*): up to ten rows on a page, and *Page switch speed* — normal, fast or fastest — for swipes, the Home button, drags and accessibility paging.
 - **Glass layer over the wallpaper** (1.0.5+; *Settings ▸ Home screen*): an optional frosted sheet behind the icons and the bars, from the top of the screen to the bottom, with a strength slider. The system bars' icons turn dark or light to stay readable over it.
+- **Wallpaper scrolling** (1.1.0+, on by default; *Settings ▸ Home screen ▸ Wallpaper scrolling*): the wallpaper moves with the home pages as you swipe. Turn it off for a wallpaper that stays still.
 
 ## App drawer &amp; universal search
 
@@ -32,6 +33,8 @@ An optional **most-used apps** row can appear above the alphabetical list. You c
 **The drawer's look.** *Settings ▸ App drawer* gives the drawer an **icon size** of its own (0.9.8+), a **background colour** or none at all with an opacity slider (0.9.7+, 1.0.0+; the text turns black or white to match, or takes a **label colour** of your own, 1.0.1+), a **picture of your own** behind the drawer with a dim for legibility (1.0.0+), and an optional **wallpaper blur** behind the rising drawer with a strength slider (Android 12+, 0.9.9+). *Hide apps that are on the home screen* keeps the drawer to the apps you have not placed (0.9.8+).
 
 **Work profile (0.9.2+).** When the phone has a work profile, the drawer shows **Personal | Work** tabs under the search box. The Work tab lists the work profile's apps with the work badge, and a floating **Pause work apps** button pauses the profile; while it is paused, a card with **Unpause** replaces the grid (pausing needs ARK-launcher as the default home app). Search covers both profiles. The tabs appear and disappear on their own as the profile is set up, paused or removed; without a work profile the drawer looks as before.
+
+**Private space (1.1.0+, Android 15 and later).** When the phone has a private space and ARK-launcher is the default home app, the drawer shows a **Private** tab under the search box, with *Personal* (and *Work*). While the space is locked the tab says so and offers **Unlock**; unlocked, it lists the space's apps with a **Lock** button, an **Install** tile and a shortcut to Android's **Private space settings**. While the space is unlocked the search finds its apps too, marked with a lock, and typing "private space" leads to the tab. To keep a locked space out of sight, use Android's own hide setting on Android 16, or *Settings ▸ App drawer ▸ Hide Private space when locked* on Android 15: a locked space then has no tab and is opened by typing "private space" in the drawer's search. ARK-launcher stores nothing about private apps: they are in no backup, they get no notification dots, and their notifications appear in none of the launcher's widgets.
 
 ## Widgets
 
@@ -80,6 +83,10 @@ Until ARK-launcher is your default home app, a card on the home screen offers to
 - **Appearance:** *Show folder names* switches for the home screen and the app drawer (0.9.5+), *Folder columns* for 3 to 6 icons per row in an open folder (0.9.9+), and *Settings ▸ Folder appearance* (1.0.5+): app names in folders on or off, the folder's icon size, row spacing, and a background colour and opacity of your own — the text turns dark or light to match.
 - **In the app drawer:** create drawer folders from *Settings ▸ App drawer ▸ Folders in app drawer* to group apps in the drawer itself; the list there edits them, and its *Add apps* picker has a search field (0.9.5+). In the drawer a tap opens a folder as a card by its icon and a long-press opens its editor; folders are listed A–Z or moved by hand (0.9.5+), and can lead the list or sit among the apps A–Z (0.9.9+).
 
+## Look and colours (1.1.0+)
+
+*Settings ▸ Appearance ▸ Base colour* colours the whole launcher from one colour of your choice: **Orange** (the default), **Blue**, **Green**, **Violet**, **Rose**, **Teal**, **Yellow** or **Red**, **Black** for a look without colour, or **Chameleon**, which follows your wallpaper. Everything is coloured from it, in the light and the dark theme, and text stays readable on every colour. The shapes are softer too: grouped lists and pill-shaped controls in Settings, a pill-shaped search field and tabs in the app drawer, and grouped long-press menus.
+
 ## Icons
 
 - **[Third-party icon packs](Icon-Packs)** — apply an installed icon pack across home, dock, drawer and folders.
@@ -122,7 +129,7 @@ The phone's own status bar icons (clock, battery, signal) follow what is behind 
 
 ## Customization summary
 
-Settings open on a short main page of categories, each with a page of its own, and a search field there finds any setting by its name or description and opens its page at the row (1.0.6+); reopening Settings within five minutes returns to the page that was open. From **Settings** you can adjust: home / dock / drawer **grid columns**, **labels** (show/hide, one or two lines, size, colour), **dock opacity**, the **page indicator** and its **home page marker** (ring or house icon), **infinite scrolling**, **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, the **people widget's privacy and batch delivery**, the **home page**, **drawer search** sources, and more.
+Settings open on a short main page of categories, each with a page of its own, and a search field there finds any setting by its name or description and opens its page at the row (1.0.6+); reopening Settings within five minutes returns to the page that was open. From **Settings** you can adjust: the **base colour** of the whole launcher (1.1.0+), home / dock / drawer **grid columns**, **labels** (show/hide, one or two lines, size, colour), **dock opacity**, the **page indicator** and its **home page marker** (ring or house icon), **infinite scrolling**, **wallpaper scrolling**, **themed icons** and **icon packs**, the **status bar**, **gestures**, **notification** style, the **people widget's privacy and batch delivery**, the **home page**, **drawer search** sources, and more.
 
 ## Keeping up to date
 
