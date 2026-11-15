@@ -1,4 +1,4 @@
-# ARK-launcher
+# ARK-Launcher
 
 A modern, lightweight **Android home-screen launcher** built entirely with **Jetpack Compose** and **Material 3**. It is available in English, Finnish, German, Spanish, French, Polish, Portuguese, Russian, Swedish and Turkish (English is the fallback), and free and open-source under the Apache-2.0 license.
 
@@ -41,6 +41,8 @@ Updates come from the GitHub Releases page, or automatically through F-Droid or 
 - A glass layer over the wallpaper, a font for the whole launcher, and an app drawer with a colour or a picture of your own
 - One base colour for the whole look — eight colours, Black, or Chameleon, which follows the wallpaper — and a wallpaper that scrolls with the pages
 - Android's **private space** as a tab in the app drawer (Android 15 and later)
+- A **screensaver** for a charging phone, in six styles with a clock, the battery and charging details
+- **Icon shapes** — eight shapes for every app icon — and a charging animation on the home screen
 - Settings on a short main page of categories, with a search that opens the right page at the row
 - Lock and unlock sounds you pick, apps that open with a zoom from their icon
 - Configurable gestures, notification dots, an optional status bar, and more

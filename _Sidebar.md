@@ -1,4 +1,4 @@
-### ARK-launcher
+### ARK-Launcher
 
 - [Home](Home)
 - [Getting Started](Getting-Started)

@@ -2,7 +2,7 @@
 
 ## 1. Install
 
-ARK-launcher is distributed as a signed APK on the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page (it is not on the Play Store). It is also on [F-Droid](https://f-droid.org/packages/org.arkikeskus.launcher/), which ships the same signed APK.
+ARK-Launcher is distributed as a signed APK on the [Releases](https://github.com/jrs8205/ARK-launcher/releases/latest) page (it is not on the Play Store). It is also on [F-Droid](https://f-droid.org/packages/org.arkikeskus.launcher/), which ships the same signed APK.
 
 1. On your Android device, open the [latest release](https://github.com/jrs8205/ARK-launcher/releases/latest) and download the `.apk` asset.
 2. Open the downloaded file. Android will ask to allow installing from this source the first time — allow it, then install.
@@ -16,7 +16,7 @@ Every release is built with R8 and signed with the same key, so a newer APK alwa
 You have two ways:
 
 - **From the app:** on first launch a welcome card appears with a **Set as default launcher** button. Tap it and confirm in the system dialog.
-- **From Android settings:** *Settings ▸ Apps ▸ Default apps ▸ Home app* and pick **ARK-launcher**.
+- **From Android settings:** *Settings ▸ Apps ▸ Default apps ▸ Home app* and pick **ARK-Launcher**.
 
 To switch back to another launcher later, use the same *Default apps ▸ Home app* screen.
 
@@ -36,6 +36,8 @@ The launcher asks for a permission only when you enable the feature that needs i
 | **Notification dots / badges**, status-bar notification icons, the notifications widget and the **People widget** | Notification access | Settings ▸ Notifications ▸ *Notification access* (a shortcut is provided in the app's settings; the People widget asks for it) |
 | **Status bar** mobile signal | Read phone state | Requested when you turn the status bar on |
 | **Contact search** in the drawer | Read contacts | Requested when you enable it in the drawer settings |
+| The screensaver's **battery full notification** (1.2.0+) | Send notifications | Requested when you turn that switch on (*Settings ▸ Screensaver*) |
+| The screensaver's **start as soon as charging begins** (1.2.0+) | Wake lock | Granted without a prompt; used only while that switch is on |
 
 None of these are required to use the launcher — skip the ones you don't want.
 

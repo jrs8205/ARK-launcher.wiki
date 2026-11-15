@@ -20,6 +20,14 @@ Android 11 (API 30) and newer.
 
 Grant **notification access**: *Settings ▸ Notifications ▸ Notification access* (there's a shortcut in the app's notification settings), then enable dots in the launcher's settings. Some apps also disable badges in their own notification-channel settings.
 
+## Notification access is greyed out and cannot be turned on
+
+That is Android's *restricted settings* protection (Android 13 and later) for apps installed from an APK file. Tap the greyed-out switch once, then open *Settings ▸ Apps ▸ ARK-Launcher*, tap the three dots in the top right corner and choose **Allow restricted settings**. After that the switch can be turned on. Since 1.2.0 the launcher's *Settings ▸ Permissions* page says this too and opens the app's info for you.
+
+## The screensaver is replaced by a dim clock in a dark room
+
+On Android 17 that is the system's *Low light mode*: in the dark it shows its own clock in place of the chosen screensaver. Turn it off on Android's screensaver page (*Settings ▸ Display ▸ Screen saver ▸ Low light mode*) to keep the launcher's screensaver in the dark too. No app can change that setting for you.
+
 ## An icon pack doesn't appear in the picker, or doesn't change some icons
 
 - Make sure the pack is a real, fully-installed icon pack. A few "icon pack maker" apps only produce a pack after you export it.
@@ -40,11 +48,11 @@ Turn on **Lock desktop** in *Settings ▸ Home screen*. Icons can't be moved, re
 
 ## Where is my private space?
 
-ARK-launcher shows Android's own private space; it does not create one. Set it up first in Android's settings (on a Pixel: *Settings ▸ Security & privacy ▸ Private space*). Since 1.1.0 (Android 15 and later) it is then the **Private** tab in the app drawer, once ARK-launcher is your default launcher. If you hide it while it is locked, type "private space" in the drawer's search to open it. See **[Features ▸ App drawer](Features#app-drawer--universal-search)**.
+ARK-Launcher shows Android's own private space; it does not create one. Set it up first in Android's settings (on a Pixel: *Settings ▸ Security & privacy ▸ Private space*). Since 1.1.0 (Android 15 and later) it is then the **Private** tab in the app drawer, once ARK-Launcher is your default launcher. If you hide it while it is locked, type "private space" in the drawer's search to open it. See **[Features ▸ App drawer](Features#app-drawer--universal-search)**.
 
 ## Which languages does the launcher speak, and how do I change it?
 
-Since 0.8.4: English, Finnish, German, Spanish, French, Portuguese, Russian, Swedish and Turkish; since 0.8.7 also Polish. The launcher follows the phone's language and falls back to English for any other language. On Android 13 and newer you can also pick the launcher's own language under *Settings ▸ System ▸ Languages ▸ App languages ▸ ARK-launcher*. English and Finnish are maintained by the author; the other languages have not been reviewed by native speakers yet, so corrections are welcome as an issue or a pull request (the strings live in each module's `values-<lang>/strings.xml`).
+Since 0.8.4: English, Finnish, German, Spanish, French, Portuguese, Russian, Swedish and Turkish; since 0.8.7 also Polish. The launcher follows the phone's language and falls back to English for any other language. On Android 13 and newer you can also pick the launcher's own language under *Settings ▸ System ▸ Languages ▸ App languages ▸ ARK-Launcher*. English and Finnish are maintained by the author; the other languages have not been reviewed by native speakers yet, so corrections are welcome as an issue or a pull request (the strings live in each module's `values-<lang>/strings.xml`).
 
 ## How do I report a bug or request a feature?
 
