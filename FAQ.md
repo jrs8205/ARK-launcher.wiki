@@ -46,6 +46,10 @@ The status bar shows mobile signal only when a SIM with service is present. On a
 
 Turn on **Lock desktop** in *Settings ▸ Home screen*. Icons can't be moved, removed, or added while it's on; taps still launch apps.
 
+## Is a profile the same as Android's work profile?
+
+No. A **[profile](Profiles)** (1.3.0+) is a home screen of its own inside the launcher: its own pages, dock, widgets and look. It installs, hides and pauses nothing: apps that a profile leaves off its home screen keep running and notifying. Android's work profile is a separate thing and shows as the *Work* tab in the app drawer.
+
 ## Where is my private space?
 
 ARK-Launcher shows Android's own private space; it does not create one. Set it up first in Android's settings (on a Pixel: *Settings ▸ Security & privacy ▸ Private space*). Since 1.1.0 (Android 15 and later) it is then the **Private** tab in the app drawer, once ARK-Launcher is your default launcher. If you hide it while it is locked, type "private space" in the drawer's search to open it. See **[Features ▸ App drawer](Features#app-drawer--universal-search)**.

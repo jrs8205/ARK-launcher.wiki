@@ -36,6 +36,7 @@ The launcher asks for a permission only when you enable the feature that needs i
 | **Notification dots / badges**, status-bar notification icons, the notifications widget and the **People widget** | Notification access | Settings ▸ Notifications ▸ *Notification access* (a shortcut is provided in the app's settings; the People widget asks for it) |
 | **Status bar** mobile signal | Read phone state | Requested when you turn the status bar on |
 | **Contact search** in the drawer | Read contacts | Requested when you enable it in the drawer settings |
+| **Count apps opened elsewhere** for the most used apps (1.3.0+) | Usage access | Given in Android's settings; the switch (*Settings ▸ App drawer*) and *Settings ▸ Permissions* lead there. Read only while the switch is on |
 | The screensaver's **battery full notification** (1.2.0+) | Send notifications | Requested when you turn that switch on (*Settings ▸ Screensaver*) |
 | The screensaver's **start as soon as charging begins** (1.2.0+) | Wake lock | Granted without a prompt; used only while that switch is on |
 

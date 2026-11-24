@@ -25,6 +25,10 @@ Device-specific bookkeeping (such as the last-backup timestamp) is not included.
 
 A restore is a **full replace** of your current layout and settings.
 
+## Profiles and backups (1.3.0+)
+
+With **[profiles](Profiles)**, a backup file holds **one profile**, the one in use; the export button names it. Restoring a file replaces the profile in use and **removes the other profiles**. The confirmation names them before anything is changed.
+
 ## Restoring widgets
 
 Widget IDs are specific to each device, so a restored widget can't be reconnected automatically. Instead, each restored widget comes back as a **"Tap to set up" placeholder** in its original position and size. **Tap the placeholder** to reconnect it — Android shows its permission dialog and the placeholder turns into the live widget. If you don't want a restored widget, long-press its placeholder to remove it.
