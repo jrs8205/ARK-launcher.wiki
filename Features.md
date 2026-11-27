@@ -22,7 +22,7 @@ A practical guide to what the launcher does and how to use it.
 
 ## Profiles (1.3.0+)
 
-Up to eight home screens of your own, each with its own pages, dock, widgets, folders, grid and look, and one in use at a time: *Settings ▸ Profiles*. See **[Profiles](Profiles)**.
+Up to eight home screens of your own, each with its own pages, dock, widgets, folders, grid and look, and one in use at a time: *Settings ▸ Profiles*. Since 1.3.1 a profile is also switched from the home screen: the *Profiles* row of the home screen's menu, or a one-cell **Switch profile** widget. See **[Profiles](Profiles)**.
 
 ## App drawer &amp; universal search
 
@@ -103,6 +103,7 @@ Until ARK-Launcher is your default home app, a card on the home screen offers to
 - **Material You themed icons** — monochrome, tinted to your system colours (on supported Android versions). *Theme every icon* gives apps without a themed icon a one-colour silhouette of their own (0.9.9+).
 - **Icon size** — the *Icon size* slider in Settings (80–130 %) scales the icons on the home screen, in the dock and in the app drawer; an icon never grows past its cell (0.9.0+). The size sliders (icon, label text, notification badge) show their value as a percent, move in 5 % steps with a small tick, and a *Default* button appears whenever the value is off 100 % (0.9.1+).
 - **App-label text size and colour**, adjustable per your taste, and **one- or two-line labels**: a *Two-line labels* switch for the home screen (off by default) and one for the app drawer (on by default) lets long names wrap instead of being cut off (0.7.16+).
+- **Automatic label colour** (1.3.1+; *Settings ▸ Icons ▸ Label text color ▸ Automatic*): the home screen's texts follow the wallpaper, dark on a light one and light on a dark one: app and folder names, the page dots and the built-in battery, notification and People widgets. A new install starts with it; updating keeps the colour you had.
 - **Your own icon and name for an app** (0.9.3+) — *Edit* in the long-press menu shows the app's icon and name: type a new name, or tap the icon to pick another — *Original*, a picture *From gallery* (cut to your phone's icon shape) or any icon of an installed icon pack, with a search and the pack's own match for the app first, marked *Suggested*. The picked icon shows everywhere the app does (home, dock, drawer, folders, search). *Reset to default* brings back the app's own name and icon. An icon from a pack travels in a backup; a gallery picture stays on the phone.
 - **Icon shapes** (1.2.0+; *Settings ▸ Icons ▸ Icon shape*) — circle, squircle, rounded square, square, teardrop, hexagon, octagon or flower for every app icon and pinned shortcut, or *System* for the phone's own shape. An older icon without layers is enlarged to fill the shape (a free-form logo stands on a plate of it). Icons from an icon pack keep the shape their pack gave them.
 - **Font** (1.0.0+; *Settings ▸ Icons ▸ Font*) — one font for everything the launcher draws, from the six families Android ships.

@@ -25,10 +25,18 @@ The same in every profile: gestures, notification settings, hidden apps, your ow
 - **Switch:** tap a profile in the list; the one in use says *In use*. The home screen, the dock and the look change together.
 - **Rename or delete:** the pencil beside a profile. Deleting a profile removes its home screen, dock and widgets, and asks first.
 - The limit is eight profiles.
+- A new *Empty* profile starts with the **Automatic** label colour (1.3.1+); a copy keeps the colour of its source.
+
+## Switching from the home screen (1.3.1+)
+
+With two or more profiles, a profile can be changed without opening Settings:
+
+- **The home screen's menu:** long-press an empty spot and choose *Profiles*. The list marks the profile in use; tap another one to switch. *Manage profiles* opens *Settings ▸ Profiles*.
+- **The Switch profile widget:** a one-cell widget that looks like an app icon, with the profile's first letter and its name under it. Add it from the widget picker and choose the profile it opens; a tap switches to that profile at once, on a locked desktop too.
 
 ## Profiles and backups
 
-A backup file holds **one profile**, the one in use; the export button names it. Restoring a file replaces the profile in use and **removes the other profiles**. The confirmation names them before anything is changed. See **[Backup &amp; Restore](Backup-and-Restore)**.
+A backup file holds **one profile**, the one in use; the export button names it. Restoring a file replaces the profile in use and **removes the other profiles**. The confirmation names them before anything is changed. Since 1.3.1 the suggested file name carries the profile's name when there are several profiles. See **[Backup &amp; Restore](Backup-and-Restore)**.
 
 ## Updating from an earlier version
 
