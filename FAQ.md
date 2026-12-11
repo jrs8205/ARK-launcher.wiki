@@ -56,7 +56,7 @@ ARK-Launcher shows Android's own private space; it does not create one. Set it u
 
 ## Which languages does the launcher speak, and how do I change it?
 
-Since 0.8.4: English, Finnish, German, Spanish, French, Portuguese, Russian, Swedish and Turkish; since 0.8.7 also Polish. The launcher follows the phone's language and falls back to English for any other language. On Android 13 and newer you can also pick the launcher's own language under *Settings ▸ System ▸ Languages ▸ App languages ▸ ARK-Launcher*. English and Finnish are maintained by the author; the other languages have not been reviewed by native speakers yet, so corrections are welcome as an issue or a pull request (the strings live in each module's `values-<lang>/strings.xml`).
+Since 0.8.4: English, Finnish, German, Spanish, French, Portuguese, Russian, Swedish and Turkish; since 0.8.7 also Polish, and since 1.4.0 Sardinian (a contributor's translation). The launcher follows the phone's language and falls back to English for any other language. On Android 13 and newer you can also pick the launcher's own language under *Settings ▸ System ▸ Languages ▸ App languages ▸ ARK-Launcher*. English and Finnish are maintained by the author; the other languages have not been reviewed by native speakers yet, so corrections are welcome as an issue or a pull request (the strings live in each module's `values-<lang>/strings.xml`).
 
 ## How do I report a bug or request a feature?
 

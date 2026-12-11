@@ -1,6 +1,6 @@
 # ARK-Launcher
 
-A modern, lightweight **Android home-screen launcher** built entirely with **Jetpack Compose** and **Material 3**. It is available in English, Finnish, German, Spanish, French, Polish, Portuguese, Russian, Swedish and Turkish (English is the fallback), and free and open-source under the Apache-2.0 license.
+A modern, lightweight **Android home-screen launcher** built entirely with **Jetpack Compose** and **Material 3**. It is available in English, Finnish, German, Spanish, French, Polish, Portuguese, Russian, Sardinian, Swedish and Turkish (English is the fallback), and free and open-source under the Apache-2.0 license.
 
 This wiki is the user guide. For the project overview and developer notes, see the [README](https://github.com/jrs8205/ARK-launcher#readme).
 
